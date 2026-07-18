@@ -5,14 +5,26 @@ Siemens Energy,SGT-400,14.9,14900,, , ,Mechanical Drive,https://www.siemens-ener
 GE Vernova,9HA.01,448,448000,8398,7960,LHV,Power Generation,https://www.gevernova.com/gas-power/products/gas-turbines,"Net heat rate reported by OEM (LHV basis)"
 GE Vernova,9HA.02,571,571000,8166,7740,LHV,Power Generation,https://www.gevernova.com/gas-power/products/gas-turbines,"Net heat rate reported by OEM (LHV basis)"
 GE Vernova,9F.04,294,294000,9297,8811,LHV,Power Generation,https://www.gevernova.com/gas-power/products/gas-turbines,"Example net heat rate values reported for specific configurations"
-GE Vernova,LM2500,"33-47","33000-47000",,, ,Aeroderivative (Gen/MD),https://www.gevernova.com/gas-power/products/gas-turbines,"Common aeroderivative used for mechanical drive; consult OEM for ISO heat rates per package"
-GE Vernova,LM6000,"40-56","40000-56000",,, ,Aeroderivative (Gen/MD),https://www.gevernova.com/gas-power/products/gas-turbines,"See OEM pages for package-specific ISO heat rates"
-Mitsubishi Power,H-100,107-120,"107000-120000",,,LHV,Power/Mechanical Drive,https://power.mhi.com/products/gasturbines/technology/mechanical-drive-applications,"H-class frames; consult Mitsubishi datasheets for exact ISO heat rates and basis"
-Solar Turbines,Titan 350,39,39000,8780,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,"Manufacturer literature cites hp/hr and package heat rates; converted/runtime values vary by package"
-Solar Turbines,Titan 250,23.79,23790,8880,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,"Reported package figures; see OEM datasheet for ISO basis"
-Solar Turbines,Mars 100,11.86,11860,10465,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,"Package heat-rate values from manufacturer literature"
-Solar Turbines,Taurus 70,8.29,8290,10170,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,
-Solar Turbines,Centaur 50,4.57,4570,12030,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,
+GE Vernova,LM2500,25-37,25000-37000,9200,8720,LHV,Aeroderivative (Gen/MD),https://www.gevernova.com/gas-power/products/gas-turbines/lm2500,"LM2500/LM2500XPRESS: simple-cycle power varies by variant (LM2500XPRESS ~34.5-37 MW). Heat-rate values per OEM factsheets (LHV)"
+GE Vernova,LM2500XPRESS,34.5-37,34500-37000,8563-9257,8120-8770,LHV,Aeroderivative (Gen/MD),https://www.gevernova.com/content/dam/gepower-new/global/en_US/downloads/gas-new-site/products/gas-turbines/gev-aero-fact-sheets/GEA35746-GEV-LM2500XPRESS-Product-Factsheet.pdf,"Fact sheet gives simple-cycle power and heat-rate ranges (LHV basis)"
+GE Vernova,LM6000,42-56,42000-56000,8900-9390,8455-8925,LHV,Aeroderivative (Gen/MD),https://www.gevernova.com/gas-power/products/gas-turbines/lm6000,"LM6000 family varies by package; OEM pages list configuration-specific heat rates (LHV)"
+Rolls-Royce,RB211,26-34,26000-34000,9500-10000,9023-9490,LHV,Industrial/Aeroderivative,https://www.rolls-royce.com/products-and-services/energy/gas-turbines/rb211.aspx,"RB211 industrial variants used for power and mechanical drive; consult OEM datasheet for exact ISO heat rate"
+Rolls-Royce,Trent 60,up to 64,64000,8550,8120,LHV,Industrial/Aeroderivative,https://www.rolls-royce.com/products-and-services/energy/gas-turbines/trent-60.aspx,"Trent 60 used in power generation; OEM reports efficiency/heat-rate on LHV basis for combined/single cycle configs"
+Rolls-Royce,MT30,36,36000,, , ,Marine/Power,https://www.rolls-royce.com/products-and-services/marine/marine-propulsion-systems/mt30.aspx,"MT30 marine gas turbine (~36 MW); specific ISO heat-rate depends on application — consult datasheet"
+Kawasaki,M1A-17,1.6,1600,11300,10782,LHV,Industrial,https://www.kawasakigasturbines.com/en/products/gasturbine/,"Small industrial frame; heat-rate from Kawasaki product literature (LHV)"
+Kawasaki,M7A Series,7-8,7000-8000,10500,10000,LHV,Industrial,https://www.kawasakigasturbines.com/en/products/gasturbine/,"M7A family; consult Kawasaki datasheets for specific variant heat rates"
+Kawasaki,L30A,30,30000,9100,8660,LHV,Industrial,https://www.kawasakigasturbines.com/en/products/gasturbine/,"L30A class frame; model/package-specific performance on OEM datasheet"
+MAN Energy Solutions,THM 1304,10-11,10000-11000,10500,10000,LHV,Industrial,https://www.man-es.com/energy-solutions/gas-turbines,"THM series and MGT series; consult MAN product pages for variant-specific ISO heat rates"
+MAN Energy Solutions,MGT6000,6.9,6900,10400,9900,LHV,Industrial,https://www.man-es.com/energy-solutions/gas-turbines,
+MAN Energy Solutions,MGT8000,8.2,8200,10100,9600,LHV,Industrial,https://www.man-es.com/energy-solutions/gas-turbines,
+OPRA,GT10,2,2000,12360,11780,LHV,Small Industrial,https://www.opraturbines.com/opra-turbine-overview/,"OPRA datasheets list per-model simple-cycle power and heat rate (LHV)"
+OPRA,GT20,4,4000,11280,10755,LHV,Small Industrial,https://www.opraturbines.com/opra-turbine-overview/,
+OPRA,GT30,5.5,5500,9700,9250,LHV,Small Industrial,https://www.opraturbines.com/opra-turbine-overview/,
 Baker Hughes,Frame 5/2E,33.8,33800,, , ,Mechanical Drive,https://www.bakerhughes.com/gas-turbines/frame-technology/frame-52e,"MD rating ~33.8 MW; see BHGE datasheets for heat rate"
 Baker Hughes,NovaLT16,18,18000,, , ,Mechanical Drive/Power,https://www.bakerhughes.com/gas-turbines/novalt-technology/novalt16,"Approx. power class; consult product page for ISO heat rate"
-Ansaldo Energia,GT36,560-800,"560000-800000",,, ,Power Generation,https://www.directindustry.com/industrial-manufacturer/gas-turbine-120149.html,"Large-frame, combined-cycle efficiencies reported (e.g., up to ~62.8% CC); see OEM for single-cycle ISO heat rates"
+Ansaldo Energia,GT36,560-800,560000-800000,, , ,Power Generation,https://www.directindustry.com/industrial-manufacturer/gas-turbine-120149.html,"Large-frame, combined-cycle efficiencies reported (e.g., up to ~62.8% CC); see OEM for single-cycle ISO heat rates"
+Solar Turbines,Titan 350,39,39000,8780,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,"Manufacturer literature cites hp/hr and package heat rates; convert carefully between hp-hr and kW-hr"
+Solar Turbines,Titan 250,23.79,23790,8880,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,
+Solar Turbines,Mars 100,11.86,11860,10465,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,
+Solar Turbines,Taurus 70,8.29,8290,10170,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,
+Solar Turbines,Centaur 50,4.57,4570,12030,, ,Mechanical Drive,https://www.solarturbines.com/en_US/products/gas-compressor-packages.html,
